@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0057-insert-interval](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0057-insert-interval/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0130-surrounded-regions](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0130-surrounded-regions/) | Medium |
+| [0198-house-robber](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0200-number-of-islands/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -285,6 +286,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0005-longest-palindromic-substring](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0022-generate-parentheses/) | Medium |
 | [0070-climbing-stairs](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0070-climbing-stairs/) | Easy |
+| [0198-house-robber](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0198-house-robber/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0509-fibonacci-number](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0509-fibonacci-number/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
