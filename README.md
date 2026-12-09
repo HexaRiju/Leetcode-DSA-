@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0200-number-of-islands/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0463-island-perimeter](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0463-island-perimeter/) | Easy |
@@ -186,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0099-recover-binary-search-tree](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -294,6 +296,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0198-house-robber/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0509-fibonacci-number](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0509-fibonacci-number/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -403,4 +406,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0509-fibonacci-number/) | Easy |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0300-longest-increasing-subsequence/) | Medium |
 <!---LeetCode Topics End-->
