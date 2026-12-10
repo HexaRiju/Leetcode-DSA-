@@ -1,21 +1,19 @@
 class Solution {
     public int lengthOfLIS(int[] nums) {
-        int[][] dp = new int [nums.length][nums.length + 1];
-        for(int[] i : dp)
-            Arrays.fill(i, -1);
-        return fun(nums, -1, 0, dp);
-    }
-    public int fun(int[] nums, int prev, int i, int[][] dp){
-        if(i == nums.length)
-            return 0;
-        if(dp[i][prev + 1] != -1)
-            return dp[i][prev + 1];
-        int skip = fun(nums, prev, i + 1, dp);
-        int take = 0;
-        if(prev == -1 || nums[prev] < nums[i])
-            take = 1 + fun(nums, i, i + 1, dp);
-        
-        dp[i][prev + 1] = Math.max(take, skip);
-        return dp[i][prev + 1];
+        int max = 0, n = nums.length;
+        int[] res = new int[n];
+        for(int i = 0; i < n; i++){
+            max = ++ res[i];
+            for(int j = 0; j < i; j++){
+                if(nums[j] < nums[i])
+                    max = Math.max(max, res[j] + 1);
+            }
+            res[i] = max;
+        }
+        System.out.println(Arrays.toString(res));
+        max = 1;
+        for(int i : res)
+            max = Math.max(max, i);
+        return max;    
     }
 }
