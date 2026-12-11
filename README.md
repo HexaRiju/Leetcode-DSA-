@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0002-add-two-numbers/) | Medium |
+| [0062-unique-paths](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0070-climbing-stairs/) | Easy |
 | [0509-fibonacci-number](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0509-fibonacci-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -299,6 +300,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0005-longest-palindromic-substring](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0022-generate-parentheses/) | Medium |
 | [0055-jump-game](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0055-jump-game/) | Medium |
+| [0062-unique-paths](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -421,4 +423,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/1143-longest-common-subsequence/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
