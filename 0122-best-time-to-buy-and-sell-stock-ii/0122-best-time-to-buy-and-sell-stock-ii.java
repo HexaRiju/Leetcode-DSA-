@@ -4,7 +4,7 @@ class Solution {
         int t = 2;
         int[][] dp = new int[n + 1][t + 1];
         for(int i = n - 1; i >= 0; i--){
-            for(int j = 0; j <= t; j++){
+            for(int j = 0; j <= 2; j++){
                 if(j == 2)
                     dp[i][j] = Math.max(dp[i + 1][j - 1] - prices[i] , dp[i + 1][j]);
                 if(j == 1)
