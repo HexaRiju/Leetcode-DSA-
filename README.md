@@ -43,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0622-design-circular-queue](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0622-design-circular-queue/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0778-swim-in-rising-water/) | Hard |
+| [0860-lemonade-change](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0860-lemonade-change/) | Easy |
 | [0994-rotting-oranges](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0994-rotting-oranges/) | Medium |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/1186-maximum-subarray-sum-with-one-deletion/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -289,6 +290,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
+| [0860-lemonade-change](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0860-lemonade-change/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
