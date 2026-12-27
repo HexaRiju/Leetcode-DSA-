@@ -10,13 +10,7 @@ class Solution {
                 if(i == asteroids.length)
                     break;
             }
-            if(asteroids[i] > 0 && stack.peek() > 0)
-                stack.push(asteroids[i]);
-            else if(asteroids[i] < 0 && stack.peek() < 0)
-                stack.push(asteroids[i]);
-            else if(asteroids[i] > 0 && stack.peek() < 0)
-                stack.push(asteroids[i]);
-            else{
+            if(asteroids[i] < 0 && stack.peek() > 0){
                 int a1 = (int)Math.abs(asteroids[i]);
                 int a2 = (int)Math.abs(stack.peek());
                 if(a1 > a2){
@@ -29,6 +23,9 @@ class Solution {
                 }
                 else
                     stack.pop();
+            }
+            else{
+               stack.push(asteroids[i]); 
             }
             i++;
         }
