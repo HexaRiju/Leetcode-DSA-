@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0836-rectangle-overlap](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0836-rectangle-overlap/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3870-count-commas-in-range](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3870-count-commas-in-range/) | Easy |
+| [3894-traffic-signal-color](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +269,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -369,6 +371,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/2402-meeting-rooms-iii/) | Hard |
+| [3894-traffic-signal-color](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3894-traffic-signal-color/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
