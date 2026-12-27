@@ -45,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0523-continuous-subarray-sum](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0622-design-circular-queue](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0622-design-circular-queue/) | Medium |
+| [0735-asteroid-collision](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0735-asteroid-collision/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0860-lemonade-change](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0860-lemonade-change/) | Easy |
 | [0994-rotting-oranges](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0994-rotting-oranges/) | Medium |
@@ -153,6 +154,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0144-binary-tree-preorder-traversal](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0735-asteroid-collision](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0735-asteroid-collision/) | Medium |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -372,6 +374,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0735-asteroid-collision](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0735-asteroid-collision/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [3894-traffic-signal-color](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/3894-traffic-signal-color/) | Easy |
