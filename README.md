@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0057-insert-interval/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -150,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0020-valid-parentheses/) | Easy |
+| [0084-largest-rectangle-in-histogram](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0143-reorder-list](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0143-reorder-list/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -471,5 +473,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0853-car-fleet](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0853-car-fleet/) | Medium |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/HexaRiju/Leetcode-DSA-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 <!---LeetCode Topics End-->
