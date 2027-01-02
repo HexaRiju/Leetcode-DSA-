@@ -17,18 +17,18 @@ class Solution {
     public TreeNode invertTree(TreeNode root) {
         if(root == null)
             return root;
-        ans(root);
-        return root;
+        return ans(root);
     }
-    public void ans(TreeNode root){
+    public TreeNode ans(TreeNode root){
         if(root == null || (root.left == null && root.right == null))
-            return;
+            return root;
         else{
-            TreeNode t = root.left;
-            root.left = root.right;
-            root.right = t;
-            ans(root.left);
-            ans(root.right);
+            TreeNode left = ans(root.left);
+            TreeNode right = ans(root.right);
+            root.left = right;
+            root.right = left;
+            return root;
+           
         }
     }
 }
